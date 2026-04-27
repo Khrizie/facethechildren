@@ -1,5 +1,5 @@
 import { devNavUrl, urlDeveloper } from "../functions/functions-general";
-import Dashboard from "../pages/developer/dashboard/Dashboard";
+import Donorlist from "../pages/developer/donorlist/Donorlist";
 import Employees from "../pages/developer/employees/Employees";
 import Roles from "../pages/developer/settings/roles/Roles";
 import Users from "../pages/developer/settings/users/Users";
@@ -9,12 +9,12 @@ export const routeDeveloper = [
     path: `${devNavUrl}/${urlDeveloper}`,
     element: (
       <>
-        <Dashboard />
+        <Donorlist />
       </>
     ),
   },
   {
-    path: `${devNavUrl}/${urlDeveloper}/Dashboard`,
+    path: `${devNavUrl}/${urlDeveloper}/Donorlist`,
     element: (
       <>
         <Dashboard />

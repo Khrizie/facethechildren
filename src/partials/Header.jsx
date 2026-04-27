@@ -2,6 +2,7 @@ import React from "react";
 import { FaIndent } from "react-icons/fa";
 import { MdOutlineLogout, MdOutlineMailOutline } from "react-icons/md";
 import { devNavUrl, urlDeveloper } from "../functions/functions-general";
+import logo from '../assets/ftc_logo.png';
 
 const Header = () => {
   const [loading, setLoading] = React.useState(false);
@@ -18,14 +19,14 @@ const Header = () => {
   const firstName = roleIsDeveloper ? "John" : "James";
   const lastName = roleIsDeveloper ? "Doe" : "Gun";
   const email = roleIsDeveloper ? "john@gmail.com" : "gun@gmail.com";
-  const nickName = "JD";
+  const nickName = "MM";
   const handleShowNavigation = () => {};
   return (
     <>
       <div className="print:hidden fixed z-[52] bg-white w-full flex justify-between items-center h-16 border-solid border-b-2 border-primary px-2">
         <div className="flex items-center lg:w-full lg:justify-normal relative z-10">
           <div className="group-hover:opacity-20 flex items-center lg:justify-start lg:min-h-[44px] lg:min-w-[170px] max-h-[44px] max-w-[170px] m-0.5">
-            <button
+            {/* <button
               onClick={handleShowNavigation}
               className={`py-4 pl-1 pr-4 text-gray-600 bg-white z-50 flex items-center rounded-br-sm focus:outline-0 cursor-pointer duration-200 ease-in`}
               //   title={store.isNavFullShow ? "Expand" : "Collapse"}
@@ -35,9 +36,9 @@ const Header = () => {
               //   !store.isNavFullShow && "rotate-180"
               // }`}
               />
-            </button>
-            <div className="pl-1">
-              <img src="LOGO" alt="LOGO" />
+            </button> */}
+            <div className="pl-4">
+              <img src={logo} alt="LOGO" />
             </div>
           </div>
         </div>

@@ -4,7 +4,7 @@
 $conn = null;
 $conn = checkDbConnection();
 //make use of classes for save database
-$val = new Employees ($conn);
+$val = new childrenlist ($conn);
 
 if(array_key_exists("id",$_GET)){
 $val->employee_aid = $_GET ['id'];
@@ -13,7 +13,7 @@ checkId($val->employee_aid);
 
 $query = checkDelete($val);
 http_response_code(200);
-returnSuccess($val, "Employees Delete", $query);
+returnSuccess($val, "childrenlist Delete", $query);
 }
 
 checkEndPoint();

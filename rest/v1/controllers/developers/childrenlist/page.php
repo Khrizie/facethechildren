@@ -4,14 +4,14 @@ require '../../../core/header.php';
 // use needed functions
 require '../../../core/functions.php';
 // use models
-require '../../../models/developers/employees/Employees.php';
+require '../../../models/developers/childrenlist/childrenlist.php';
 
 //check database connection
 $conn = null;
 $conn = checkDbConnection();
 //make use of classes for save database
 // store models into var
-$val = new Employees ($conn);
+$val = new childrenlist ($conn);
 
 //get payload from frontend
 $body = file_get_contents('php://input');

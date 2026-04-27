@@ -4,7 +4,7 @@
 $conn = null;
 $conn = checkDbConnection();
 //make use of classes for save database
-$val = new Employees ($conn);
+$val = new childrenlist ($conn);
 
 $val->employee_is_active = 1;
 $val->employee_first_name = trim($data['employee_first_name']);
@@ -18,5 +18,5 @@ isNameExist($val, $val->employee_first_name);
 
 $query = checkCreate($val);
 http_response_code(200);
-returnSuccess($val, "Employees Create", $query);
+returnSuccess($val, "childrenlist Create", $query);
 

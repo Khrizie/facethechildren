@@ -4,10 +4,10 @@ import { FaCogs, FaUser } from "react-icons/fa";
 
 export const navList = [
   {
-    label: "Dashboard",
+    label: "DONOR list",
     icon: <MdDashboard />,
     menu: "dashboard",
-    path: `${devNavUrl}/${urlDeveloper}/dashboard`,
+    path: `${devNavUrl}/${urlDeveloper}/donorlist`,
     submenu: "",
   },
   {

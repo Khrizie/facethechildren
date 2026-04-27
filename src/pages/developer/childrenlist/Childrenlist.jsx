@@ -3,8 +3,8 @@ import Layout from "../Layout";
 import { FaPlus } from "react-icons/fa";
 import { StoreContext } from "../../../store/StoreContext";
 import { setIsAdd } from "../../../store/StoreAction";
-import ModalAddEmployees from "./ModalAddEmployees";
-import EmployeesList from "./EmployeesList";
+import ModalAddEmployees from "./ModalAddChildrenlist";
+import EmployeesList from "./ChildrenlistList";
 
 const Employees = () => {
   const { store, dispatch } = React.useContext(StoreContext);

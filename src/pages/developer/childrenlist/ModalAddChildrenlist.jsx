@@ -17,16 +17,16 @@ import {
 } from "../../../store/StoreAction";
 import { StoreContext } from "../../../store/StoreContext";
 
-const ModalAddEmployees = ({ itemEdit }) => {
+const ModalAddChildrenlist = ({ itemEdit }) => {
   const { store, dispatch } = React.useContext(StoreContext);
   const queryClient = useQueryClient();
   const mutation = useMutation({
     mutationFn: (values) =>
       queryData(
         itemEdit
-          ? `${apiVersion}/controllers/developers/employees/employees.php?id=${itemEdit.employee_aid}`
+          ? `${apiVersion}/controllers/developers/childrenlist/childrenlist.php?id=${itemEdit.employee_aid}`
           : //   update records
-            `${apiVersion}/controllers/developers/employees/employees.php`,
+            `${apiVersion}/controllers/developers/childrenlist/childrenlist.php`,
         //   create records
         itemEdit
           ? "put" //put if update a records
@@ -34,7 +34,7 @@ const ModalAddEmployees = ({ itemEdit }) => {
         values,
       ),
     onSuccess: (data) => {
-      queryClient.invalidateQueries({ queryKey: ["employees"] });
+      queryClient.invalidateQueries({ queryKey: ["childrenlist"] });
       if (data.success) {
         dispatch(setSuccess(true));
         dispatch(setMessage(`successfully${itemEdit ? "updated" : "added"}`));
@@ -81,7 +81,7 @@ const ModalAddEmployees = ({ itemEdit }) => {
         {/* HEADER */}
         <div className="modal-header relative mb-4">
           <h3 className="text-dark text-sm">
-            {itemEdit ? "Update" : "Add"} employee
+            {itemEdit ? "Update" : "Add"} children
           </h3>
           <button
             type="button"
@@ -176,4 +176,4 @@ const ModalAddEmployees = ({ itemEdit }) => {
   );
 };
 
-export default ModalAddEmployees;
+export default ModalAddChildrenlist;
